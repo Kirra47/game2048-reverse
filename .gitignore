@@ -1,0 +1,11 @@
+.DS_Store
+*.apk
+*.aab
+*.keystore
+*.jks
+build/*.apk
+build/sign.keystore
+
+# 本地构建脚本输出
+*.idsig
+*.aligned

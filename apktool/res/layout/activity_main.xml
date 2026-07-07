@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/frame" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="12.0sp" android:id="@id/copyright" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="25.0dp" android:text=" Design By PEAS Studio" android:alpha="0.7" android:fontFamily="sans-serif-condensed" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/tool_items_bar" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <FrameLayout android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageButton android:id="@id/action_clear" android:background="@drawable/item_tool_bg" android:padding="10.0dp" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_item_clear" android:scaleType="centerInside" android:onClick="useClear" android:contentDescription="清除道具" />
+            <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:layout_gravity="end|top" android:id="@id/badge_clear" android:background="@drawable/item_badge_bg" android:paddingLeft="4.0dp" android:paddingTop="1.0dp" android:paddingRight="4.0dp" android:paddingBottom="1.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:minWidth="17.0dp" android:minHeight="17.0dp" android:layout_marginEnd="-2.0dp" />
+        </FrameLayout>
+        <FrameLayout android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageButton android:id="@id/action_diy" android:background="@drawable/item_tool_bg" android:padding="9.0dp" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_item_diy" android:scaleType="centerInside" android:onClick="useDiy" android:contentDescription="DIY 道具" />
+            <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:layout_gravity="end|top" android:id="@id/badge_diy" android:background="@drawable/item_badge_bg" android:paddingLeft="4.0dp" android:paddingTop="1.0dp" android:paddingRight="4.0dp" android:paddingBottom="1.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:minWidth="17.0dp" android:minHeight="17.0dp" android:layout_marginEnd="-2.0dp" />
+        </FrameLayout>
+    </LinearLayout>
+</FrameLayout>
